@@ -23,7 +23,9 @@ BBB<-function(n,p,alpha,beta)
  
 }
 
-n<-1
+set.seed(695)
+
+n<-100
 p<-0.3
 alpha<-1
 beta<-1
@@ -57,5 +59,5 @@ BNN<-function(n,mu,sigma,theta,tau)
   
   
 }
-
-BNN(10,20,5,12,4)
+set.seed(695)
+BNN(100,20,5,12,4)
